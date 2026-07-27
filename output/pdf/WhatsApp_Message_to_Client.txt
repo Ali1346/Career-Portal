@@ -1,0 +1,43 @@
+Assalam-o-Alaikum Dear [Client Name],
+
+I have attached the "Career Portal Client Review and Ownership Handover Guide" for your review.
+
+Current demo website:
+http://46.224.200.204/
+
+Please review the website and the screenshots in the attached PDF. The guide summarizes the current changes, including the job and application flow, role-based online tests, candidate tracking, invigilator referrals, complaints, public results, responsive pages, and security controls.
+
+After your review and final approval, the next step is to move the website to production using accounts owned and controlled by you:
+
+1. Hetzner Cloud for the server/hosting:
+https://console.hetzner.com/
+
+2. Cloudflare for the domain and DNS:
+https://dash.cloudflare.com/
+
+3. GitHub for the private website source-code repository:
+https://github.com/
+
+I already have prepared and verified developer-side accounts that have supported the demo work. However, if you want complete control of the website, billing, renewals, recovery, server, domain, and source code, please create and verify new accounts in your own name/business email on all three platforms.
+
+Please enable two-factor authentication on every account. Do not send me your passwords, OTP codes, recovery codes, payment card details, or identity documents. Once the accounts are ready, you can invite me as a project member/collaborator with the permissions needed for setup.
+
+No production server or domain will be purchased until you approve the exact option and current price. Hetzner server charges are shown in the Hetzner Console; domain registration is normally purchased for a registration term and renewed from Cloudflare.
+
+After the accounts and purchases are ready, I will:
+- Configure the server, database, storage, backups, and security.
+- Move the website files and data to your server.
+- Connect your domain through Cloudflare.
+- Enable HTTPS.
+- Configure production email, WhatsApp, and payment services.
+- Test the complete website and complete the final launch/handover.
+
+Please reply with:
+1. Website approved, or one final list of corrections.
+2. Your three preferred domain names.
+3. Your monthly server budget.
+4. Confirmation when the Hetzner, Cloudflare, and GitHub accounts are created and verified.
+
+You may also complete the approval checklist on the final page of the attached PDF.
+
+Thank you.

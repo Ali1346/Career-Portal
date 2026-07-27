@@ -1,0 +1,8 @@
+{
+  "name": "user-guide-build",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "docx": "^9.0.2"
+  }
+}

@@ -1,0 +1,43 @@
+Dear Sir,
+
+I have completed the requested Career Portal changes and prepared the attached "Client Review, Approval and Ownership Guide" with current screenshots for your review.
+
+Current demo website:
+http://46.224.200.204/
+
+Please review both the live demo and the attached PDF. The current IP address is being used for demonstration and approval. The final website will use your selected domain, HTTPS security certificate, and production accounts.
+
+The next step, after your approval, is to create and verify the following accounts in your own name or business email:
+
+1. Hetzner hosting: https://console.hetzner.com/
+2. Cloudflare domain and DNS: https://dash.cloudflare.com/
+3. GitHub source-code repository: https://github.com/
+
+I already have verified working accounts and used my setup to prepare the demo. However, if you want full ownership and control of the website, billing, domain, hosting, recovery access, and source code, the final production services should be purchased and maintained in your own accounts.
+
+Please use your own email, contact details, and payment method, and enable two-factor authentication. Do not send passwords, OTP codes, card details, API keys, or identity documents to me. Instead, invite me as a project member, account member, or repository collaborator with only the access needed for deployment.
+
+After you select and purchase the approved domain and server, and send the official invitations, I will:
+
+- Upload the website and migrate the database to your server.
+- Configure the domain and DNS.
+- Enable HTTPS.
+- Configure production email, WhatsApp, payment, and secret settings.
+- Run final application, login, test, payment, tracking, referral, complaint, security, and backup checks.
+- Place the source code and deployment instructions in your GitHub repository.
+
+Please reply with one of the following:
+
+APPROVED FOR LAUNCH
+
+or
+
+FINAL CORRECTIONS:
+1. ...
+2. ...
+3. ...
+
+Please note: Cloudflare domain registration is normally paid annually. Hetzner Cloud hosting is billed according to usage, up to the monthly price cap; it is not an installment purchase plan. The exact domain and server prices should be reviewed and approved before purchase.
+
+Regards,
+Hassan

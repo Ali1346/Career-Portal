@@ -1,0 +1,61 @@
+Dear Sir,
+
+I have completed the requested Career Portal changes and prepared the attached Client Review, Approval and Ownership Guide with fresh screenshots of the current website.
+
+Current demo website:
+http://46.224.200.204/
+
+Please review the live demo and the attached PDF. The current IP address is being used for demonstration and final approval. After approval, the website will be moved to the client-owned production accounts and will use the selected domain with HTTPS.
+
+Railway and Spaceship are the recommended budget-friendly and simpler alternatives to the previously discussed Hetzner and Cloudflare setup. They were selected to reduce the initial setup and management complexity and to keep the expected starting cost low. However, they are not guaranteed to be the absolute cheapest providers in every situation because the final cost depends on Railway usage, the selected domain name, and its renewal price.
+
+For the final launch, please create and verify the following accounts using your own email, contact details, recovery information, and payment method:
+
+1. Railway hosting and backend:
+https://railway.com/
+
+2. Spaceship domain registration:
+https://www.spaceship.com/domains/
+
+3. GitHub source-code repository:
+https://github.com/
+
+I already have verified working accounts and have used my development setup to prepare and demonstrate the website. However, if you want complete control of the domain, hosting, billing, account recovery, database, uploaded documents, and source code, the production services should be created and purchased through your own accounts.
+
+Important payment information:
+
+- Railway hosting is billed monthly according to usage. The Hobby plan currently has a $5 monthly minimum that includes the first $5 of usage. The final bill may be higher if the application, database, storage, or traffic uses more resources.
+- A Spaceship domain is not normally paid month to month. A domain is purchased for one year and renewed yearly.
+- Spaceship currently lists a standard .com at approximately $8.88 plus a $0.20 ICANN fee for the first year, and approximately $9.98 plus the $0.20 ICANN fee for renewal. The exact price and availability must be confirmed before purchase.
+- GitHub has a free private-repository option suitable for keeping the website source code under your ownership.
+
+Please do not send passwords, OTP codes, recovery codes, card details, API keys, or identity documents to me. Instead:
+
+- Invite me to the Railway project as an Editor.
+- Invite me to the GitHub repository as a collaborator.
+- Add the required Spaceship DNS records yourself, or complete them during a client-controlled screen-sharing session.
+
+After the accounts and purchases are ready, I will:
+
+- Upload the website and migrate the database to Railway.
+- Configure Railway PostgreSQL and private document storage.
+- Connect the Spaceship domain and enable HTTPS.
+- Configure the production email, WhatsApp, payment, and secret settings.
+- Test accounts, verification, online tests, applications, payments, status tracking, invigilator referrals, complaints, security, and backups.
+- Place the final source code and deployment instructions in your GitHub repository.
+
+Please reply with one of the following:
+
+APPROVED FOR LAUNCH
+
+or
+
+FINAL CORRECTIONS:
+1. ...
+2. ...
+3. ...
+
+Please review and approve the exact domain name, yearly domain renewal price, Railway spending limit, and expected production setup before any purchase.
+
+Regards,
+Hassan
